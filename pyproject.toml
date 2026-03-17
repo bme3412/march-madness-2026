@@ -1,0 +1,12 @@
+[project]
+name = "march-madness-2026"
+version = "0.1.0"
+description = "ML-powered March Madness bracket predictor for 2026 NCAA Tournament"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]

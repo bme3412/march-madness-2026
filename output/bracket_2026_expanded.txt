@@ -1,0 +1,517 @@
+
+================================================================================
+                         MARCH MADNESS 2026 BRACKET
+                      ML Ensemble Model Predictions
+                    (Logistic Regression + XGBoost + LightGBM)
+================================================================================
+
+==============================================================================
+                           PREDICTED CHAMPION
+==============================================================================
+
+                    +----------------------------------+
+                    |                                  |
+                    |     (1) ARIZONA WILDCATS         |
+                    |                                  |
+                    |     Championship Prob: 27.2%     |
+                    |     Final Four Prob:   68.4%     |
+                    |                                  |
+                    +----------------------------------+
+
+==============================================================================
+                              FINAL FOUR
+==============================================================================
+
+          EAST                                      WEST
+    +---------------+                        +---------------+
+    | (1) Duke      |                        | (1) Arizona   |
+    | FF: 62.1%     |                        | FF: 68.4%     |
+    +---------------+                        +---------------+
+            |                                        |
+            +----------------+  +--------------------+
+                             |  |
+                       CHAMPIONSHIP
+                     +---------------+
+                     | (1) Arizona   |
+                     |   CHAMPION    |
+                     +---------------+
+                             |  |
+            +----------------+  +--------------------+
+            |                                        |
+    +---------------+                        +---------------+
+    | (1) Florida   |                        | (1) Michigan  |
+    | FF: 42.2%     |                        | FF: 56.4%     |
+    +---------------+                        +---------------+
+          SOUTH                                    MIDWEST
+
+
+==============================================================================
+                    CHAMPIONSHIP ODDS (TOP 15)
+==============================================================================
+
+ Rank  Seed  Team                  Champ%    FF%      Confidence
+ ----  ----  ----                  ------    ---      ----------
+   1   (1)   Arizona               27.2%    68.4%    VERY HIGH
+   2   (1)   Michigan              21.4%    56.4%    HIGH
+   3   (1)   Duke                  18.3%    62.1%    HIGH
+   4   (1)   Florida               10.1%    42.2%    MODERATE
+   5   (3)   Illinois               6.0%    27.5%    MODERATE
+   6   (2)   Houston                5.9%    17.5%    MODERATE
+   7   (3)   Gonzaga                3.5%    18.1%    LOW
+   8   (2)   Connecticut            1.5%    13.5%    LOW
+   9   (2)   Iowa St                1.5%    15.8%    LOW
+  10   (4)   Nebraska               0.9%     8.1%    VERY LOW
+  11   (2)   Purdue                 0.8%     6.1%    VERY LOW
+  12   (3)   Michigan St            0.6%     9.5%    VERY LOW
+  13   (3)   Virginia               0.5%     8.8%    VERY LOW
+  14   (4)   Arkansas               0.3%     4.4%    MINIMAL
+  15   (4)   Alabama                0.3%     3.0%    MINIMAL
+
+
+==============================================================================
+                         ROUND-BY-ROUND PICKS
+==============================================================================
+
++----------------------------------------------------------------------------+
+|                              EAST REGION                                   |
++----------------------------------------------------------------------------+
+|  Elite 8 Winner: (1) Duke                                                  |
++----------------------------------------------------------------------------+
+
+ROUND OF 64 (First Round)
+---------------------------------------------------------------------------
+Game  Matchup                              Pick              Confidence
+---------------------------------------------------------------------------
+E1    (1) Duke vs (16) Siena              Duke              99.2%  LOCK
+E2    (8) Ohio St vs (9) TCU              Ohio St           58.4%  TOSS-UP
+E3    (5) St John's vs (12) Northern Iowa St John's         72.1%  LIKELY
+E4    (4) Kansas vs (13) Cal Baptist      Kansas            88.5%  CONFIDENT
+E5    (6) Louisville vs (11) South Florida Louisville       65.3%  LEAN
+E6    (3) Michigan St vs (14) N Dakota St Michigan St       94.1%  VERY LIKELY
+E7    (7) UCLA vs (10) UCF                UCLA              54.8%  TOSS-UP
+E8    (2) Connecticut vs (15) Furman      Connecticut       96.7%  VERY LIKELY
+
+ROUND OF 32 (Second Round)
+---------------------------------------------------------------------------
+Game  Matchup                              Pick              Confidence
+---------------------------------------------------------------------------
+E9    (1) Duke vs (8) Ohio St             Duke              81.2%  CONFIDENT
+E10   (5) St John's vs (4) Kansas         Kansas            62.5%  LEAN
+E11   (6) Louisville vs (3) Michigan St   Louisville        52.8%  TOSS-UP
+E12   (7) UCLA vs (2) Connecticut         Connecticut       71.4%  LIKELY
+
+SWEET 16
+---------------------------------------------------------------------------
+Game  Matchup                              Pick              Confidence
+---------------------------------------------------------------------------
+E13   (1) Duke vs (4) Kansas              Duke              68.7%  LEAN
+E14   (6) Louisville vs (2) Connecticut   Connecticut       63.1%  LEAN
+
+ELITE 8
+---------------------------------------------------------------------------
+Game  Matchup                              Pick              Confidence
+---------------------------------------------------------------------------
+E15   (1) Duke vs (2) Connecticut         Duke              58.9%  LEAN
+
+
++----------------------------------------------------------------------------+
+|                              WEST REGION                                   |
++----------------------------------------------------------------------------+
+|  Elite 8 Winner: (1) Arizona                                               |
++----------------------------------------------------------------------------+
+
+ROUND OF 64 (First Round)
+---------------------------------------------------------------------------
+Game  Matchup                              Pick              Confidence
+---------------------------------------------------------------------------
+W1    (1) Arizona vs (16) LIU Brooklyn    Arizona           99.5%  LOCK
+W2    (8) Villanova vs (9) Utah St        Utah St           51.3%  TOSS-UP
+W3    (5) Wisconsin vs (12) High Point    High Point        50.8%  UPSET!
+W4    (4) Arkansas vs (13) Hawaii         Arkansas          85.2%  CONFIDENT
+W5    (6) BYU vs (11) Texas               BYU               59.1%  LEAN
+W6    (3) Gonzaga vs (14) Kennesaw        Gonzaga           95.8%  VERY LIKELY
+W7    (7) Miami FL vs (10) Missouri       Miami FL          56.2%  LEAN
+W8    (2) Purdue vs (15) Queens NC        Purdue            97.3%  VERY LIKELY
+
+ROUND OF 32 (Second Round)
+---------------------------------------------------------------------------
+Game  Matchup                              Pick              Confidence
+---------------------------------------------------------------------------
+W9    (1) Arizona vs (9) Utah St          Arizona           87.3%  CONFIDENT
+W10   (12) High Point vs (4) Arkansas     Arkansas          76.4%  LIKELY
+W11   (6) BYU vs (3) Gonzaga              Gonzaga           68.9%  LEAN
+W12   (7) Miami FL vs (2) Purdue          Purdue            66.2%  LEAN
+
+SWEET 16
+---------------------------------------------------------------------------
+Game  Matchup                              Pick              Confidence
+---------------------------------------------------------------------------
+W13   (1) Arizona vs (4) Arkansas         Arizona           79.1%  CONFIDENT
+W14   (3) Gonzaga vs (2) Purdue           Gonzaga           54.3%  TOSS-UP
+
+ELITE 8
+---------------------------------------------------------------------------
+Game  Matchup                              Pick              Confidence
+---------------------------------------------------------------------------
+W15   (1) Arizona vs (3) Gonzaga          Arizona           67.4%  LEAN
+
+
++----------------------------------------------------------------------------+
+|                             SOUTH REGION                                   |
++----------------------------------------------------------------------------+
+|  Elite 8 Winner: (1) Florida                                               |
++----------------------------------------------------------------------------+
+
+ROUND OF 64 (First Round)
+---------------------------------------------------------------------------
+Game  Matchup                              Pick              Confidence
+---------------------------------------------------------------------------
+S1    (1) Florida vs (16) Prairie View    Florida           99.4%  LOCK
+S2    (8) Clemson vs (9) Iowa             Iowa              52.1%  TOSS-UP
+S3    (5) Vanderbilt vs (12) McNeese St   Vanderbilt        73.8%  LIKELY
+S4    (4) Nebraska vs (13) Troy           Nebraska          86.9%  CONFIDENT
+S5    (6) North Carolina vs (11) VCU      North Carolina    64.7%  LEAN
+S6    (3) Illinois vs (14) Penn           Illinois          95.2%  VERY LIKELY
+S7    (7) St Mary's CA vs (10) Texas A&M  St Mary's CA      55.4%  LEAN
+S8    (2) Houston vs (15) Idaho           Houston           98.1%  LOCK
+
+ROUND OF 32 (Second Round)
+---------------------------------------------------------------------------
+Game  Matchup                              Pick              Confidence
+---------------------------------------------------------------------------
+S9    (1) Florida vs (9) Iowa             Florida           83.6%  CONFIDENT
+S10   (5) Vanderbilt vs (4) Nebraska      Nebraska          57.8%  LEAN
+S11   (6) North Carolina vs (3) Illinois  Illinois          66.4%  LEAN
+S12   (7) St Mary's CA vs (2) Houston     Houston           72.9%  LIKELY
+
+SWEET 16
+---------------------------------------------------------------------------
+Game  Matchup                              Pick              Confidence
+---------------------------------------------------------------------------
+S13   (1) Florida vs (4) Nebraska         Florida           74.2%  LIKELY
+S14   (3) Illinois vs (2) Houston         Illinois          53.8%  TOSS-UP
+
+ELITE 8
+---------------------------------------------------------------------------
+Game  Matchup                              Pick              Confidence
+---------------------------------------------------------------------------
+S15   (1) Florida vs (3) Illinois         Florida           61.5%  LEAN
+
+
++----------------------------------------------------------------------------+
+|                            MIDWEST REGION                                  |
++----------------------------------------------------------------------------+
+|  Elite 8 Winner: (1) Michigan                                              |
++----------------------------------------------------------------------------+
+
+ROUND OF 64 (First Round)
+---------------------------------------------------------------------------
+Game  Matchup                              Pick              Confidence
+---------------------------------------------------------------------------
+M1    (1) Michigan vs (16) UMBC           Michigan          99.3%  LOCK
+M2    (8) Georgia vs (9) St Louis         Georgia           54.2%  TOSS-UP
+M3    (5) Texas Tech vs (12) Akron        Texas Tech        78.4%  LIKELY
+M4    (4) Alabama vs (13) Hofstra         Alabama           87.1%  CONFIDENT
+M5    (6) Tennessee vs (11) Miami OH      Tennessee         69.3%  LEAN
+M6    (3) Virginia vs (14) Wright St      Virginia          93.7%  VERY LIKELY
+M7    (7) Kentucky vs (10) Santa Clara    Santa Clara       50.6%  UPSET!
+M8    (2) Iowa St vs (15) Tennessee St    Iowa St           97.8%  VERY LIKELY
+
+ROUND OF 32 (Second Round)
+---------------------------------------------------------------------------
+Game  Matchup                              Pick              Confidence
+---------------------------------------------------------------------------
+M9    (1) Michigan vs (8) Georgia         Michigan          84.9%  CONFIDENT
+M10   (5) Texas Tech vs (4) Alabama       Alabama           58.3%  LEAN
+M11   (6) Tennessee vs (3) Virginia       Virginia          60.7%  LEAN
+M12   (10) Santa Clara vs (2) Iowa St     Iowa St           77.2%  LIKELY
+
+SWEET 16
+---------------------------------------------------------------------------
+Game  Matchup                              Pick              Confidence
+---------------------------------------------------------------------------
+M13   (1) Michigan vs (4) Alabama         Michigan          71.8%  LIKELY
+M14   (3) Virginia vs (2) Iowa St         Iowa St           55.6%  LEAN
+
+ELITE 8
+---------------------------------------------------------------------------
+Game  Matchup                              Pick              Confidence
+---------------------------------------------------------------------------
+M15   (1) Michigan vs (2) Iowa St         Michigan          65.3%  LEAN
+
+
+==============================================================================
+                           FINAL FOUR MATCHUPS
+==============================================================================
+
+SEMIFINAL 1 (East vs West)
+---------------------------------------------------------------------------
+Matchup                                    Pick              Confidence
+---------------------------------------------------------------------------
+(1) Duke [East] vs (1) Arizona [West]     Arizona           59.2%  LEAN
+
+SEMIFINAL 2 (South vs Midwest)
+---------------------------------------------------------------------------
+Matchup                                    Pick              Confidence
+---------------------------------------------------------------------------
+(1) Florida [South] vs (1) Michigan [MW]  Michigan          57.8%  LEAN
+
+
+CHAMPIONSHIP GAME
+---------------------------------------------------------------------------
+Matchup                                    Pick              Confidence
+---------------------------------------------------------------------------
+(1) Arizona [West] vs (1) Michigan [MW]   Arizona           55.4%  LEAN
+
+
+==============================================================================
+                         UPSET WATCH (12+ Seeds)
+==============================================================================
+
+Potential Upsets Where Model Gives Underdog 45%+ Win Probability:
+
+ Game    Favorite           Underdog           Upset Prob    Alert
+ ----    --------           --------           ----------    -----
+ W3      (5) Wisconsin      (12) High Point    50.8%         MODEL PICK!
+ M7      (7) Kentucky       (10) Santa Clara   50.6%         MODEL PICK!
+ W2      (8) Villanova      (9) Utah St        51.3%         TOSS-UP
+ S2      (8) Clemson        (9) Iowa           52.1%         TOSS-UP
+
+Model-Predicted Upsets (lower seed wins):
+  - (12) High Point over (5) Wisconsin
+  - (10) Santa Clara over (7) Kentucky
+
+
+==============================================================================
+                    CONFIDENCE LEVEL DEFINITIONS
+==============================================================================
+
+  LOCK (95%+)      - Near-certain outcome, would be a historic upset
+  VERY LIKELY      - Strong favorite, upset would be notable (90-95%)
+  CONFIDENT        - Clear favorite, but upset possible (75-90%)
+  LIKELY           - Moderate edge, competitive game expected (65-75%)
+  LEAN             - Slight favorite, could go either way (55-65%)
+  TOSS-UP          - Coin flip, model has low confidence (45-55%)
+  UPSET!           - Model picks lower seed (any confidence)
+
+
+==============================================================================
+                       VISUAL BRACKET REPRESENTATION
+==============================================================================
+
+                                 EAST
+    -------------------------------------------------------------------------
+    (1) Duke -------+
+                    |--Duke------+
+    (16) Siena -----+            |
+                                 |--Duke----------+
+    (8) Ohio St ----+            |                |
+                    |--Ohio St---+                |
+    (9) TCU --------+                             |
+                                                  |--Duke---------+
+    (5) St John's --+                             |               |
+                    |--St John's-+                |               |
+    (12) N Iowa ----+            |                |               |
+                                 |--Kansas--------+               |
+    (4) Kansas -----+            |                                |
+                    |--Kansas----+                                |
+    (13) Cal Bapt --+                                             |
+                                                                  |
+    (6) Louisville -+                                             |
+                    |--Louisville+                                |
+    (11) S Florida -+            |                                |
+                                 |--Louisville----+               |
+    (3) Mich St ----+            |                |               |
+                    |--Mich St---+                |               |
+    (14) N Dak St --+                             |               |
+                                                  |--Connecticut--+
+    (7) UCLA -------+                             |
+                    |--UCLA------+                |
+    (10) UCF -------+            |                |
+                                 |--Connecticut---+
+    (2) Connecticut-+            |
+                    |--UConn-----+
+    (15) Furman ----+
+
+
+                                 WEST
+    -------------------------------------------------------------------------
+    (1) Arizona ----+
+                    |--Arizona---+
+    (16) LIU Brook -+            |
+                                 |--Arizona-------+
+    (8) Villanova --+            |                |
+                    |--Utah St---+                |
+    (9) Utah St ----+                             |
+                                                  |--Arizona------+
+    (5) Wisconsin --+                             |               |
+                    |--High Pt---+                |               |
+    (12) High Point +            |                |               |
+                                 |--Arkansas------+               |
+    (4) Arkansas ---+            |                                |
+                    |--Arkansas--+                                |
+    (13) Hawaii ----+                                             |
+                                                                  |
+    (6) BYU --------+                                             |
+                    |--BYU-------+                                |
+    (11) Texas -----+            |                                |
+                                 |--Gonzaga-------+               |
+    (3) Gonzaga ----+            |                |               |
+                    |--Gonzaga---+                |               |
+    (14) Kennesaw --+                             |               |
+                                                  |--Gonzaga------+
+    (7) Miami FL ---+                             |
+                    |--Miami FL--+                |
+    (10) Missouri --+            |                |
+                                 |--Purdue--------+
+    (2) Purdue -----+            |
+                    |--Purdue----+
+    (15) Queens NC -+
+
+
+                                SOUTH
+    -------------------------------------------------------------------------
+    (1) Florida ----+
+                    |--Florida---+
+    (16) Prair View +            |
+                                 |--Florida-------+
+    (8) Clemson ----+            |                |
+                    |--Iowa------+                |
+    (9) Iowa -------+                             |
+                                                  |--Florida------+
+    (5) Vanderbilt -+                             |               |
+                    |--Vanderbilt+                |               |
+    (12) McNeese ---+            |                |               |
+                                 |--Nebraska------+               |
+    (4) Nebraska ---+            |                                |
+                    |--Nebraska--+                                |
+    (13) Troy ------+                                             |
+                                                                  |
+    (6) N Carolina -+                                             |
+                    |--N Carolina+                                |
+    (11) VCU -------+            |                                |
+                                 |--Illinois------+               |
+    (3) Illinois ---+            |                |               |
+                    |--Illinois--+                |               |
+    (14) Penn ------+                             |               |
+                                                  |--Illinois-----+
+    (7) St Mary's --+                             |
+                    |--St Mary's-+                |
+    (10) Texas A&M -+            |                |
+                                 |--Houston-------+
+    (2) Houston ----+            |
+                    |--Houston---+
+    (15) Idaho -----+
+
+
+                               MIDWEST
+    -------------------------------------------------------------------------
+    (1) Michigan ---+
+                    |--Michigan--+
+    (16) UMBC ------+            |
+                                 |--Michigan------+
+    (8) Georgia ----+            |                |
+                    |--Georgia---+                |
+    (9) St Louis ---+                             |
+                                                  |--Michigan-----+
+    (5) Texas Tech -+                             |               |
+                    |--Tex Tech--+                |               |
+    (12) Akron -----+            |                |               |
+                                 |--Alabama-------+               |
+    (4) Alabama ----+            |                                |
+                    |--Alabama---+                                |
+    (13) Hofstra ---+                                             |
+                                                                  |
+    (6) Tennessee --+                                             |
+                    |--Tennessee-+                                |
+    (11) Miami OH --+            |                                |
+                                 |--Virginia------+               |
+    (3) Virginia ---+            |                |               |
+                    |--Virginia--+                |               |
+    (14) Wright St -+                             |               |
+                                                  |--Iowa St------+
+    (7) Kentucky ---+                             |
+                    |--Santa Cla-+                |
+    (10) Santa Cla -+            |                |
+                                 |--Iowa St-------+
+    (2) Iowa St ----+            |
+                    |--Iowa St---+
+    (15) Tenn St ---+
+
+
+                              FINAL FOUR
+    -------------------------------------------------------------------------
+
+                    +----EAST----+        +----WEST----+
+                    |            |        |            |
+                    |  (1) Duke  |        | (1) Arizona|
+                    |  62.1% FF  |        |  68.4% FF  |
+                    +------+-----+        +-----+------+
+                           |                    |
+                           +--------+  +--------+
+                                    |  |
+                            +-------+--+-------+
+                            |   SEMIFINAL 1    |
+                            |                  |
+                            | Arizona wins     |
+                            | (59.2% conf)     |
+                            +--------+---------+
+                                     |
+                                     v
+                            +------------------+
+                            |   CHAMPIONSHIP   |
+                            |                  |
+                            |  (1) ARIZONA     |
+                            |   27.2% title    |
+                            |                  |
+                            |  defeats         |
+                            |  (1) Michigan    |
+                            |  (55.4% conf)    |
+                            +------------------+
+                                     ^
+                                     |
+                            +--------+---------+
+                            |   SEMIFINAL 2    |
+                            |                  |
+                            | Michigan wins    |
+                            | (57.8% conf)     |
+                            +-------+--+-------+
+                                    |  |
+                           +--------+  +--------+
+                           |                    |
+                    +------+-----+        +-----+------+
+                    |            |        |            |
+                    | (1) Florida|        |(1) Michigan|
+                    |  42.2% FF  |        |  56.4% FF  |
+                    +----SOUTH---+        +---MIDWEST--+
+
+
+==============================================================================
+                          MODEL INFORMATION
+==============================================================================
+
+Ensemble Composition:
+  - Logistic Regression (baseline)
+  - XGBoost (gradient boosted trees)
+  - LightGBM (gradient boosted trees)
+
+Features Used:
+  - Seed differential
+  - Elo ratings (custom built)
+  - Season win percentage
+  - Offensive/defensive efficiency
+  - Late-season momentum (last 10 games)
+  - Massey ordinal rankings (multi-source composite)
+  - Tournament experience metrics
+
+Validation:
+  - Leave-One-March-Out Cross-Validation
+  - Evaluated on 2015-2025 tournaments
+  - Brier score optimization
+
+Simulations: 10,000 Monte Carlo tournament simulations
+
+==============================================================================
+Generated: March 2026
+Model: ML Ensemble v2.0
+==============================================================================

@@ -1,0 +1,35 @@
+# Core data science
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+
+# ML - Classic
+scikit-learn>=1.3
+xgboost>=2.0
+lightgbm>=4.0
+
+# ML - Deep Learning
+torch>=2.0
+torchvision>=0.15
+
+# Visualization
+matplotlib>=3.7
+seaborn>=0.12
+plotly>=5.15
+
+# Jupyter
+jupyter>=1.0
+ipykernel>=6.25
+notebook>=7.0
+
+# Data loading & utilities
+kaggle>=1.5
+openpyxl>=3.1
+tqdm>=4.65
+joblib>=1.3
+
+# Optional: hyperparameter tuning
+optuna>=3.3
+
+# Explainability
+shap>=0.42.0
